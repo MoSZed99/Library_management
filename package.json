@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "element-ui": "^2.15.14",
+    "js-cookie": "^3.0.5"
+  },
+  "devDependencies": {
+    "@types/js-cookie": "^3.0.6"
+  }
+}
